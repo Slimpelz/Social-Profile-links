@@ -1,0 +1,77 @@
+@font-face{
+    font-family:'Inter-VariableFont_slnt,wght' ;
+    src: url("Fonts/Inter-VariableFont_slnt,wght.ttf") format('truetype');
+}
+
+body{
+    background-color: #141414;
+    font-family: 'Inter-VariableFont_slnt,wght';
+    justify-content: center;
+    text-align:  center;
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    
+}
+.sociallinksprofile{
+    background-color: #1f1f1f;
+    border-radius: 1.5rem;
+    width: 100%;
+    text-align: center;
+    padding: 1.8rem 1rem 1.8rem 1rem;
+    height: auto;
+    margin: 3rem auto;
+}
+.sociallinksprofile img{
+    width: 6rem;
+}
+
+.sociallinksprofile h3{
+    color: #ffffff;
+    font-size: 1.56rem;
+    
+}
+.sociallinksprofile h4{
+    color: #c4f82a;
+    font-size:0.88rem ;
+    margin-top: -1.25rem;
+}
+.sociallinksprofile p{
+    color: #ffffff;
+    font-size: 0.75rem;
+}
+.bars{
+    margin-top: -20px;
+}
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+ul li a{
+    text-align: center;
+    background-color:#333333;
+    display: block;
+    width: 80%;
+    color:white ;
+    margin-top : 18px;
+    margin-left: 28px;
+    padding: 0.75rem;
+    font-weight: bolder;
+    font-size: 0.75rem;
+    transition: 0.3s ease;
+    border-radius: 0.6rem;
+    text-decoration: none;
+}
+ul li a:hover{
+    background-color: #c4f82a;
+    color: #000000;
+    cursor: grab;
+}
+    
+#attribution{
+    color: #c4f82a;
+    margin: auto;
+    font-size: 0.75rem ;
+
+}
